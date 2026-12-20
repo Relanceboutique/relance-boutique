@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Relance Boutique aide les petites boutiques en ligne à automatiser leurs e-mails : paniers abandonnés, bienvenue et fidélisation.">
+<title>Relance Boutique — Des e-mails utiles, au bon moment</title>
+<style>
+:root{--bg:#f7f8fc;--ink:#172033;--muted:#667085;--purple:#635bdb;--purple2:#4e47bd;--line:#e7e9f1;--white:#fff;--soft:#efefff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.6}
+a{text-decoration:none;color:inherit}.wrap{width:min(1100px,calc(100% - 40px));margin:auto}
+header{padding:22px 0}.nav{display:flex;align-items:center;justify-content:space-between;gap:20px}.logo{font-weight:850;font-size:1.15rem;letter-spacing:-.04em}.logo span{color:var(--purple)}.navlinks{display:flex;gap:24px;color:var(--muted);font-size:.93rem;font-weight:650}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:13px 20px;border-radius:999px;background:var(--purple);color:white;font-weight:750;border:1px solid var(--purple);transition:.2s}.btn:hover{background:var(--purple2);transform:translateY(-2px)}.btn.light{background:white;color:var(--ink);border-color:var(--line)}
+.hero{padding:75px 0 85px}.heroGrid{display:grid;grid-template-columns:1.08fr .92fr;align-items:center;gap:50px}.tag{display:inline-block;padding:7px 12px;background:var(--soft);color:var(--purple2);border-radius:30px;font-size:.82rem;font-weight:800}
+h1{font-size:clamp(2.65rem,6vw,4.65rem);line-height:1.04;letter-spacing:-.065em;margin:20px 0}.accent{color:var(--purple)}.lead{font-size:1.12rem;color:var(--muted);max-width:590px;margin:0 0 27px}.actions{display:flex;gap:12px;flex-wrap:wrap}.small{font-size:.88rem;color:var(--muted);margin-top:17px}
+.visual{background:linear-gradient(145deg,#e9e8ff,#f5f7ff 60%,#e7f3ff);border:1px solid #e3e3fa;border-radius:28px;padding:25px}.mailCard{background:white;border:1px solid #fff;border-radius:20px;padding:24px;box-shadow:0 18px 55px #1d264817}.mailTop{display:flex;justify-content:space-between;color:var(--muted);font-size:.82rem}.mailIcon{width:44px;height:44px;background:var(--soft);color:var(--purple);display:grid;place-items:center;border-radius:14px;font-size:1.3rem;margin:24px 0 12px}.mailCard h3{margin:0 0 8px;font-size:1.3rem}.mailCard p{color:var(--muted);margin:0}.mailLine{height:9px;background:#eceef5;border-radius:9px;margin:17px 0 10px}.mailLine:after{content:"";display:block;width:72%;height:100%;background:var(--purple);border-radius:9px}.mailFoot{display:flex;justify-content:space-between;color:var(--muted);font-size:.84rem}
+section{padding:75px 0}.head{max-width:670px;margin-bottom:32px}.kicker{font-size:.76rem;letter-spacing:.13em;text-transform:uppercase;color:var(--purple);font-weight:850}h2{font-size:clamp(2rem,4vw,3rem);line-height:1.12;letter-spacing:-.05em;margin:9px 0 12px}.head p{color:var(--muted);margin:0}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.card{background:white;border:1px solid var(--line);border-radius:20px;padding:25px}.ico{width:44px;height:44px;border-radius:13px;background:var(--soft);display:grid;place-items:center;color:var(--purple);font-size:1.25rem;font-weight:900}.card h3{margin:16px 0 7px;font-size:1.1rem}.card p{margin:0;color:var(--muted);font-size:.95rem}
+.dark{background:#171d31;color:white;border-radius:28px;padding:42px}.dark .head p,.dark .step p{color:#c3c9d8}.dark .kicker{color:#aaa5ff}.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:30px}.step{border-top:1px solid #3c4359;padding-top:19px}.num{color:#aaa5ff;font-size:.85rem;font-weight:850}.step h3{margin:10px 0 7px}.step p{margin:0;font-size:.94rem}
+.faq{display:grid;grid-template-columns:.8fr 1.2fr;gap:45px}.faq details{background:white;border:1px solid var(--line);border-radius:14px;padding:17px 19px;margin-bottom:11px}.faq summary{cursor:pointer;font-weight:750}.faq details p{color:var(--muted);margin:10px 0 0}
+.contact{background:var(--soft);border:1px solid #e2e1ff;border-radius:27px;padding:42px;display:flex;align-items:center;justify-content:space-between;gap:25px}.contact p{color:var(--muted);margin:0}.contact h2{max-width:650px}footer{padding:25px 0 35px;color:var(--muted);font-size:.88rem}.foot{border-top:1px solid var(--line);padding-top:20px;display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+@media(max-width:780px){.hero{padding:45px 0 60px}.heroGrid,.faq{grid-template-columns:1fr;gap:28px}.cards,.steps{grid-template-columns:1fr}.dark{padding:30px 23px}.contact{padding:30px 24px;align-items:flex-start;flex-direction:column}.navlinks{display:none}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="logo" href="#">Relance <span>Boutique</span></a>
+<nav class="navlinks"><a href="#services">Services</a><a href="#methode">Méthode</a><a href="#faq">FAQ</a></nav>
+<a class="btn" href="#contact">Nous contacter →</a>
+</div></header>
+<main>
+<section class="hero"><div class="wrap heroGrid">
+<div>
+<span class="tag">Pour les petites boutiques en ligne</span>
+<h1>Ne laissez plus vos clients <span class="accent">repartir sans revenir.</span></h1>
+<p class="lead">Relance Boutique met en place des e-mails automatiques pour accueillir vos abonnés, rappeler les paniers abandonnés et garder le contact avec vos clients après leur achat.</p>
+<div class="actions"><a class="btn" href="#contact">Parler de ma boutique →</a><a class="btn light" href="#services">Découvrir les services</a></div>
+<p class="small">Une mise en place adaptée à votre boutique, avec des objectifs et des résultats suivis clairement.</p>
+</div>
+<div class="visual" aria-label="Illustration d'un e-mail de relance">
+<div class="mailCard">
+<div class="mailTop"><span>✉ Automatisation e-mail</span><span>Active</span></div>
+<div class="mailIcon">✉</div>
+<h3>Votre panier vous attend</h3>
+<p>Un rappel utile envoyé au bon moment à un client qui n'a pas terminé sa commande.</p>
+<div class="mailLine"></div>
+<div class="mailFoot"><span>Message automatique</span><strong>Relance panier</strong></div>
+</div>
+</div>
+</div></section>
+
+<section id="services"><div class="wrap">
+<div class="head"><span class="kicker">Nos services</span><h2>Des automatisations qui travaillent en arrière-plan.</h2><p>Chaque e-mail répond à une situation précise dans le parcours de vos clients.</p></div>
+<div class="cards">
+<article class="card"><div class="ico">↩</div><h3>Récupération des paniers</h3><p>Des rappels automatiques pour les visiteurs qui ajoutent des produits à leur panier sans finaliser leur commande.</p></article>
+<article class="card"><div class="ico">✦</div><h3>Bienvenue aux nouveaux abonnés</h3><p>Une série de messages pour présenter votre boutique, vos produits et vos informations essentielles.</p></article>
+<article class="card"><div class="ico">♡</div><h3>Fidélisation après achat</h3><p>Des e-mails de remerciement et de suivi pour entretenir la relation et encourager les prochains achats.</p></article>
+</div>
+</div></section>
+
+<section id="methode"><div class="wrap dark">
+<div class="head"><span class="kicker">Comment ça marche</span><h2>Trois étapes, sans complexité.</h2><p>Vous gardez la visibilité sur ce qui est mis en place et sur les messages envoyés à vos clients.</p></div>
+<div class="steps">
+<article class="step"><span class="num">01 — ÉCHANGE</span><h3>Nous découvrons votre boutique</h3><p>Vous présentez votre activité, votre plateforme et vos objectifs. Nous identifions les automatisations pertinentes.</p></article>
+<article class="step"><span class="num">02 — CONFIGURATION</span><h3>Nous préparons les e-mails</h3><p>Les messages, les déclencheurs et les délais sont configurés selon votre parcours client et vos outils.</p></article>
+<article class="step"><span class="num">03 — VÉRIFICATION</span><h3>Vous validez avant activation</h3><p>Nous testons le parcours et vérifions le bon fonctionnement avant la mise en service.</p></article>
+</div>
+</div></section>
+
+<section id="faq"><div class="wrap faq">
+<div class="head"><span class="kicker">Questions fréquentes</span><h2>Ce qu'il faut savoir.</h2><p>Une démarche claire avant de décider si le service correspond à votre boutique.</p></div>
+<div>
+<details><summary>Est-ce adapté à une petite boutique ?</summary><p>Oui. Les automatisations peuvent être mises en place progressivement, en commençant par les messages les plus utiles pour votre activité.</p></details>
+<details><summary>Dois-je déjà avoir une liste de clients ?</summary><p>Pas nécessairement pour étudier votre besoin. Les possibilités dépendent de votre plateforme, de vos abonnés et des autorisations de communication dont vous disposez.</p></details>
+<details><summary>Combien de temps faut-il pour tout installer ?</summary><p>Le délai dépend du nombre de scénarios, de vos outils et des éléments disponibles. Un calendrier vous sera communiqué après l'échange initial.</p></details>
+<details><summary>Les e-mails sont-ils envoyés sans autorisation ?</summary><p>Non. Les campagnes doivent respecter les règles applicables en matière de consentement, de protection des données et de désinscription. Nous vérifions ces points avant activation.</p></details>
+<details><summary>Comment obtenir un devis ?</summary><p>Envoyez un e-mail avec le lien de votre boutique et une courte description de votre besoin. Vous recevrez une réponse avec les prochaines étapes.</p></details>
+</div>
+</div></section>
+
+<section id="contact"><div class="wrap"><div class="contact">
+<div><span class="kicker">Parlons de votre boutique</span><h2>Voyons quelles ventes votre boutique pourrait mieux récupérer.</h2><p>Envoyez-nous un e-mail avec le lien de votre boutique et votre besoin. Nous vous répondrons pour étudier votre situation.</p></div>
+<a class="btn" href="mailto:relanceboutique@gmail.com?subject=Demande%20pour%20ma%20boutique">Nous écrire par e-mail →</a>
+</div></div></section>
+</main>
+<footer><div class="wrap foot"><span>© <span id="year"></span> Relance Boutique</span><span>Automatisation e-mail pour petites boutiques en ligne</span></div></footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body></html>
